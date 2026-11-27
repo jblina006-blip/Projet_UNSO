@@ -150,3 +150,12 @@ function affichedate()
     let a = d.getFullYear();
     document.getElementById("dates").innerHTML=j+"/"+m+"/"+a;
 }
+function changeim()
+{
+    document.getElementById("image").src="vet.jpg";
+}
+function retim()
+{
+    document.getElementById("image").src="Unso1.jpg";
+
+}

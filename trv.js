@@ -32,7 +32,7 @@ function  verif(){
     }
     if(alpha(p)==false || p.length<3|| p.length>20 )
     {
-        alert("Donner votre Préom correct slv!");
+        alert("Donner votre Prénom correct slv!");
         document.getElementById("p").style.backgroundColor="red";
         return false;
     } 
@@ -43,7 +43,12 @@ function  verif(){
     if(d=="")
     {
         alert("Donner votre Date de naissance slv!");
+         document.getElementById("d").style.backgroundColor="red";
         return false;
+    }
+      else{
+         document.getElementById("d").style.backgroundColor="lightgreen";
+
     }
     let e1=e.substring(0,e.indexOf("@"));
     let e2=e.substring(e.indexOf("@")+1,e.lastIndexOf("."));
@@ -116,7 +121,7 @@ function alphanum(ch)
 {
     let i=0;
     ch=ch.toUpperCase();
-    while(i<ch.length && (ch[i]>="A" && ch[i]<="Z") || (ch[i]>="0" && ch[i]<="9"))
+    while(i<ch.length && ((ch[i]>="A" && ch[i]<="Z") || (ch[i]>="0" && ch[i]<="9")))
     {i=i+1;}
     return i==ch.length;
 }
@@ -129,25 +134,25 @@ function verifmdp(ch)
 
     while (i < ch.length)
     {
-        if (ch[i] >= "A " && ch[i] <= "Z") {
-            maj = maj + 1;
+        if (ch[i]>="A " && ch[i]<="Z") {
+            maj=maj+1;
         }
-        else if (ch[i] >= "a" && ch[i] <= "z") {
-            min = min + 1;
+        else if (ch[i]>="a" && ch[i]<="z") {
+            min=min+1;
         }
-        else if (ch[i] >= "0" && ch[i] <= "9") {
-            chif = chif + 1;
+        else if (ch[i]>="0" && ch[i]<="9") {
+            chif=chif+1;
         }
-        i = i + 1;
+        i=i+1;
     }
-    return (maj >= 1 && min >= 1 && chif >= 1);
+    return (maj>=1 && min>=1 && chif>=1);
 }
 function affichedate()
 {
-    let d = new Date();
-    let j = d.getDate();
-    let m = d.getMonth() + 1;
-    let a = d.getFullYear();
+    let d=new Date();
+    let j=d.getDate();
+    let m=d.getMonth()+1;
+    let a=d.getFullYear();
     document.getElementById("dates").innerHTML=j+"/"+m+"/"+a;
 }
 function changeim()

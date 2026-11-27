@@ -1,0 +1,254 @@
+header{
+    background-image: url('unso2.jpg');
+    background-size: cover;
+    background-position:center ;
+    background-color: black;
+    border:solid 2px rgb(232, 232, 104);
+    width: 100%;
+    animation-name: hea ;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-timing-function: ease-in-out;
+    animation-direction: alternate;
+    height: 150px;
+   
+
+}
+
+@keyframes hea
+{
+    0%{
+         transform: translateX(0);
+        opacity: 1;
+       
+    }
+    100%{
+         transform: translateX(-100%);
+        opacity: 0.5;
+    }
+
+   
+    }
+#bd2
+{
+    background-image: url('unso22.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 800px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 20px;
+    align-items: flex-end;
+    
+
+}
+.rouge
+{
+    color: red;
+}
+#pre
+{
+    font-style: italic;
+    font-size: 40px;
+    color: antiquewhite;
+    text-shadow: 1px 1px 3px black;
+}
+#di1
+{
+    box-shadow: 0 10px 15px gray;
+    border-radius: 5px;
+    padding: 20px;
+    border: dashed 2px wheat ;
+    text-align: center;
+    background-color: rgb(15, 15, 15,0.65);
+    width: 70%;
+}
+article
+{
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    color: beige;
+}
+iframe
+{
+    width: 100%;
+    height: 100%;
+}
+nav
+{
+    width: 20%;
+    float: left;
+    height: 850px;
+    background-color: rgb(32, 32, 104);
+    color: bisque;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+section
+{
+    width: 55%;
+    float: left;
+    height: 850px;
+    margin: 0;
+}
+.id2
+{
+    margin-bottom: 2rem;
+    text-align: right;
+}
+fieldset
+{
+    background: white;
+    padding: 20px;
+    box-shadow: 0 4px 8px grey;
+    border-top: 0;
+    border-bottom: 0;
+    background-color: darkslategray;
+    border-left:  rgb(83, 83, 186) solid 3px;
+    border-right: rgb(83, 83, 186) solid 3px;
+   
+}
+legend
+{
+    font-size: 50px;
+    color: rgb(115, 102, 82);
+}
+form
+{
+    margin: auto;
+    width: 800px;
+    font-weight: bold;
+    height: 600px;
+    
+}
+label
+{
+    display: inline-block;
+    margin: 10px;
+    width: 120px;
+}
+input[type=text],input[type=number]
+{
+    width: 250px;
+    height: 20px;
+}
+#bd3
+{
+    background-color: beige;
+    
+}
+#bt
+{
+    text-align: center;
+    margin-top: 20px;
+}
+#bt1,#bt2
+{
+   width: 100px ;
+   height: 40px;
+   background-color: bisque; 
+   border-radius: 15px;
+   border: 3px solid grey;
+   font-size: 20px;
+}
+#bt1:hover
+{
+    background-color: lightseagreen;
+    color: green;
+}
+#bt2:hover
+{
+    background-color:rgb(226, 85, 85);
+    color: red;
+}
+input[type=text]:hover,input[type=number]:hover,textarea:hover
+{
+    background-color: blanchedalmond;
+    border-color: rgb(213, 143, 57);
+
+}
+.a:visited
+{
+    color: rgb(226, 226, 181);
+}
+.a:hover
+{
+
+
+    color: pink;
+  
+}
+ul
+{
+    box-shadow: 2px 6px 15px black;
+    background-color: rgb(180, 180, 186);
+    width: 250px;
+    height: 400px ;
+    margin: 20px;
+    border-radius: 10px;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+   
+}
+aside {
+    width:25%;
+    background-color: #121212;
+    height:850px;
+    float: right;
+    color:#facc15;
+    font-weight: bold;
+    text-align: center;
+     margin: 0;
+  
+}
+
+aside img {
+    width: 100%;
+    height:auto;
+    display: block;
+
+}
+.im
+{
+    width: 50px;
+    height: 40px;
+    border-radius: 5px;
+}
+.im:hover
+{
+    transform: scale(1.10);
+}
+footer
+{
+    clear: both;
+    background-color: antiquewhite;
+    color: rgb(36, 36, 107);
+
+}
+h3
+{
+    font-size: 20px;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.bd
+{
+    background-color: rgb(32, 32, 56);
+}
+caption
+{
+    text-align: center;
+    caption-side: top;
+    font-size: 30px;
+    font-style: italic;
+    color: rgb(239, 192, 105);
+}
+#dates
+{
+    color: #800020;
+    font-size: 30px;
+}

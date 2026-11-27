@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body id="bd3">
+    <form action="" method="post" onsubmit="return verif()">
+        <fieldset>
+            <legend>Inscription Client</legend>
+            <div class="di2"><label for="c">Cin:</label><input placeholder="Entrez Votre Cin" id="c" type="text" required></div>
+            <div class="di2"><label for="n">Nom:</label><input placeholder="Entrez Votre Nom" id="n" type="text" ></div>
+            <div class="di2"><label for="p">Prénom:</label><input type="text" placeholder="Entrez Votre Prénom" id="p" ></div>
+            <div class="di2"><label for="d">Date de naissance:</label><input id="d" placeholder="Entrez Votre Date de naissance"  type="date"></div>
+            <div class="di2"><label for="e">Email:</label><input id="e" type="email" placeholder="Entrez Votre Email" ></div>
+            <div class="di2"><label for="m">Mot de passe:</label><input id="m" type="password"  placeholder="Entrez Votre Mot de passe"></div>
+            <div class="di2"><label for="t">Numéro de téléphone:</label><input id="t" type="text"  placeholder="Entrez Votre Numéro de téléphone"></div>
+            <div class="di2"><label>Genre:</label>
+                <input name="n" type="radio"  id="g1"><label for="g1">Homme</label> 
+                <input name="n" type="radio" id="g2"><label for="g2">Femme</label></div>
+            <div class="di2"><label for="adr">Adresse:</label><textarea  id="adr"></textarea>
+                <label for="gov">Gouvernorat:</label>
+                <input type="text" list="gouvv"  id="gov" placeholder="Ecrire votre Gouvernorat...">
+                <datalist id="gouvv">
+                     <option value="Tunis"></option>
+                    <option value="Ariana">
+                    <option value="Béja">
+                    <option value="Ben Arous">
+                    <option value="Bizerte">
+                    <option value="Gabès">
+                    <option value="Gafsa">
+                    <option value="Jendouba">
+                    <option value="Kairouan">
+                    <option value="Kasserine">
+                    <option value="Kébili">
+                    <option value="Le Kef">
+                    <option value="Mahdia">
+                    <option value="Manouba">
+                    <option value="Médenine">
+                    <option value="Monastir">
+                    <option value="Nabeul">
+                    <option value="Sfax">
+                    <option value="Sidi Bouzid">
+                    <option value="Siliana">
+                    <option value="Sousse">
+                    <option value="Tataouine">
+                    <option value="Tozeur">
+                    <option value="Zaghouan">
+                </datalist>
+
+            </div>
+            <div id="bt">
+                <input type="submit" value="S'inscrire" id="bt1">
+                <input type="reset" value="Annuler" id="bt2">
+            </div>
+        </fieldset>
+    </form>
+    <script src="trv.js"></script>
+</body>
+</html>
